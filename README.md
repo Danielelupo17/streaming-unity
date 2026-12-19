@@ -1,13 +1,15 @@
-# Schermo+ · demo TV
+# Schermo+ · interfaccia TV
 
-Prototipo statico di interfaccia TV con navigazione da telecomando, scheda serie, selezione stagione ed episodi sempre visibili e controlli fullscreen dimostrativi.
+Sito statico per navigare una raccolta personale con il telecomando: stagioni sempre visibili, episodi selezionabili e lettore HTML5.
 
-## Pubblicazione su GitHub Pages
+## Configurare il catalogo
 
-Il sito non richiede build o dipendenze: GitHub Pages può servire direttamente `index.html` dalla root del branch pubblicato.
+Modifica `catalog.js`: cambia il titolo e la descrizione, poi sostituisci i valori `url: ""` con URL diretti ai tuoi video o stream autorizzati. Ogni stagione può avere quanti episodi vuoi.
 
-Dopo aver caricato il repository su GitHub, apri **Settings → Pages**, scegli **Deploy from a branch**, seleziona il branch `main` e la cartella `/ (root)`, quindi salva. La pagina sarà disponibile all'indirizzo GitHub Pages mostrato nelle impostazioni del repository.
+Gli URL devono puntare al file multimediale riproducibile, non alla pagina web che lo contiene. MP4 e WebM sono le opzioni più compatibili; il supporto HLS (`.m3u8`) dipende dal browser Fire TV e dal server. Questo prototipo non include un servizio di autenticazione o un proxy.
 
-## Limiti della demo
+Il repository è pubblico e GitHub Pages pubblica anche `catalog.js`: non inserire password, token o URL privati. Prima di caricare URL reali, controlla che siano destinati a essere pubblici. Per sorgenti riservate serve un servizio autenticato, non un segreto nel codice della pagina.
 
-I titoli e le schermate sono fittizi. Il player mostra solo un'anteprima dell'interfaccia e non contiene video né collegamenti a sorgenti. Il supporto effettivo di tasti e fullscreen va verificato sul browser della Fire TV Stick.
+## GitHub Pages
+
+Pubblicazione configurata da `main` / root. Il sito non richiede build o dipendenze.
